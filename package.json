@@ -1,0 +1,9 @@
+{
+  "name": "runway-cafe-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static homepage demonstration for Runway Cafe",
+  "scripts": {
+    "dev": "npx serve ."
+  }
+}
